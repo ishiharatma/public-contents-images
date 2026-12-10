@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" font-family="'Noto Sans CJK JP','Noto Sans JP','Hiragino Sans','Segoe UI',sans-serif">
+<rect width="960" height="330" fill="#ffffff"/>
+<line x1="60.0" y1="40.0" x2="60.0" y2="280.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="60.0" y="298.0" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">0</text>
+<line x1="197.6" y1="40.0" x2="197.6" y2="280.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="197.6" y="298.0" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">20</text>
+<line x1="335.2" y1="40.0" x2="335.2" y2="280.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="335.2" y="298.0" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">40</text>
+<line x1="472.8" y1="40.0" x2="472.8" y2="280.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="472.8" y="298.0" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">60</text>
+<line x1="610.4" y1="40.0" x2="610.4" y2="280.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="610.4" y="298.0" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">80</text>
+<line x1="748.0" y1="40.0" x2="748.0" y2="280.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="748.0" y="298.0" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">100</text>
+<line x1="885.6" y1="40.0" x2="885.6" y2="280.0" stroke="#e4e3df" stroke-width="1"/>
+<text x="885.6" y="298.0" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">120</text>
+<text x="490.0" y="322.0" font-size="12" fill="#52514e" text-anchor="middle" font-weight="normal">Seconds after the stop begins</text>
+<text x="60.0" y="30.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="bold">StopTask, scale-in, etc. (scheduler-initiated, measured)</text>
+<rect x="115.7" y="56.0" width="206.4" height="22.0" rx="4" fill="#b9b8b3"/>
+<text x="121.7" y="72.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">ALB deregistration delay 30 s</text>
+<rect x="437.7" y="90.0" width="103.2" height="22.0" rx="4" fill="#2a78d6"/>
+<text x="546.9" y="106.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">App drain 15 s</text>
+<line x1="437.7" y1="50.0" x2="437.7" y2="140.0" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="437.7" y="156.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="bold">SIGTERM +54.9 s</text>
+<line x1="781.0" y1="50.0" x2="781.0" y2="140.0" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="781.0" y="156.0" font-size="12" fill="#0b0b0b" text-anchor="middle" font-weight="bold">STOPPED +104.8 s</text>
+<text x="60.0" y="190.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="bold">Fargate Spot interruption (expected, from the docs)</text>
+<rect x="60.0" y="206.0" width="103.2" height="22.0" rx="4" fill="#eb6834"/>
+<text x="169.2" y="222.0" font-size="12" fill="#0b0b0b" text-anchor="start" font-weight="normal">App drain 15 s / SIGTERM with the notice</text>
+<line x1="885.6" y1="200.0" x2="885.6" y2="264.0" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="879.6" y="276.0" font-size="12" fill="#0b0b0b" text-anchor="end" font-weight="bold">forced stop at 120 s</text>
+</svg>
