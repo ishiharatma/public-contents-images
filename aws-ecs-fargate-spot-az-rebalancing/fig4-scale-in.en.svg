@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" font-family="'Noto Sans CJK JP','Noto Sans JP','Hiragino Sans','Segoe UI',sans-serif">
+<rect width="960" height="300" fill="#ffffff"/>
+<rect x="30.0" y="15.0" width="14.0" height="14.0" rx="3" fill="#2a78d6"/>
+<text x="50.0" y="26.0" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">FARGATE (on-demand)</text>
+<rect x="208.2" y="15.0" width="14.0" height="14.0" rx="3" fill="#eb6834"/>
+<text x="228.2" y="26.0" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">FARGATE_SPOT</text>
+<text x="30.0" y="68.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="bold">① Desired 9</text>
+<text x="131.0" y="96.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="bold">1a</text>
+<text x="205.0" y="96.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="bold">1c</text>
+<text x="279.0" y="96.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="bold">1d</text>
+<text x="30.0" y="141.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">FARGATE</text>
+<rect x="98.0" y="110.0" width="66.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="106.0" y="116.0" width="18.0" height="18.0" rx="3" fill="#2a78d6"/>
+<rect x="128.0" y="116.0" width="18.0" height="18.0" rx="3" fill="#2a78d6"/>
+<rect x="172.0" y="110.0" width="66.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="180.0" y="116.0" width="18.0" height="18.0" rx="3" fill="#2a78d6"/>
+<rect x="246.0" y="110.0" width="66.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="254.0" y="116.0" width="18.0" height="18.0" rx="3" fill="#2a78d6"/>
+<text x="30.0" y="199.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">SPOT</text>
+<rect x="98.0" y="168.0" width="66.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="106.0" y="174.0" width="18.0" height="18.0" rx="3" fill="#eb6834"/>
+<rect x="128.0" y="174.0" width="18.0" height="18.0" rx="3" fill="#eb6834"/>
+<rect x="172.0" y="168.0" width="66.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="180.0" y="174.0" width="18.0" height="18.0" rx="3" fill="#eb6834"/>
+<rect x="246.0" y="168.0" width="66.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="254.0" y="174.0" width="18.0" height="18.0" rx="3" fill="#eb6834"/>
+<rect x="276.0" y="174.0" width="18.0" height="18.0" rx="3" fill="#eb6834"/>
+<text x="30.0" y="236.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">Total</text>
+<text x="131.0" y="236.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="bold">4</text>
+<text x="205.0" y="236.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="bold">2</text>
+<text x="279.0" y="236.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="bold">3</text>
+<path d="M324,170 l14,0 m-6,-6 l6,6 l-6,6" fill="none" stroke="#8a8985" stroke-width="2"/>
+<text x="340.0" y="68.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="bold">② Scale in to 6</text>
+<text x="377.0" y="96.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="bold">1a</text>
+<text x="451.0" y="96.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="bold">1c</text>
+<text x="525.0" y="96.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="bold">1d</text>
+<rect x="344.0" y="110.0" width="66.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="352.0" y="116.0" width="18.0" height="18.0" rx="3" fill="#2a78d6"/>
+<rect x="374.0" y="116.0" width="18.0" height="18.0" rx="3" fill="none" stroke="#8a8985" stroke-width="1.5" stroke-dasharray="3 2"/>
+<line x1="378.0" y1="120.0" x2="388.0" y2="130.0" stroke="#8a8985" stroke-width="1.5"/>
+<line x1="388.0" y1="120.0" x2="378.0" y2="130.0" stroke="#8a8985" stroke-width="1.5"/>
+<rect x="418.0" y="110.0" width="66.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="426.0" y="116.0" width="18.0" height="18.0" rx="3" fill="#2a78d6"/>
+<rect x="492.0" y="110.0" width="66.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="500.0" y="116.0" width="18.0" height="18.0" rx="3" fill="#2a78d6"/>
+<rect x="344.0" y="168.0" width="66.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="352.0" y="174.0" width="18.0" height="18.0" rx="3" fill="none" stroke="#8a8985" stroke-width="1.5" stroke-dasharray="3 2"/>
+<line x1="356.0" y1="178.0" x2="366.0" y2="188.0" stroke="#8a8985" stroke-width="1.5"/>
+<line x1="366.0" y1="178.0" x2="356.0" y2="188.0" stroke="#8a8985" stroke-width="1.5"/>
+<rect x="374.0" y="174.0" width="18.0" height="18.0" rx="3" fill="none" stroke="#8a8985" stroke-width="1.5" stroke-dasharray="3 2"/>
+<line x1="378.0" y1="178.0" x2="388.0" y2="188.0" stroke="#8a8985" stroke-width="1.5"/>
+<line x1="388.0" y1="178.0" x2="378.0" y2="188.0" stroke="#8a8985" stroke-width="1.5"/>
+<rect x="418.0" y="168.0" width="66.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="426.0" y="174.0" width="18.0" height="18.0" rx="3" fill="#eb6834"/>
+<rect x="492.0" y="168.0" width="66.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="500.0" y="174.0" width="18.0" height="18.0" rx="3" fill="#eb6834"/>
+<rect x="522.0" y="174.0" width="18.0" height="18.0" rx="3" fill="#eb6834"/>
+<text x="377.0" y="236.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="bold">1</text>
+<text x="451.0" y="236.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="bold">2</text>
+<text x="525.0" y="236.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="bold">3</text>
+<text x="340.0" y="268.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">3 tasks stopped in 1a (most tasks) → SPOT 0/1/2</text>
+<path d="M570,170 l14,0 m-6,-6 l6,6 l-6,6" fill="none" stroke="#8a8985" stroke-width="2"/>
+<text x="650.0" y="68.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="bold">③ AZ rebalancing ~15 min later</text>
+<text x="687.0" y="96.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="bold">1a</text>
+<text x="761.0" y="96.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="bold">1c</text>
+<text x="835.0" y="96.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="bold">1d</text>
+<rect x="654.0" y="110.0" width="66.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="662.0" y="116.0" width="18.0" height="18.0" rx="3" fill="#2a78d6"/>
+<rect x="728.0" y="110.0" width="66.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="736.0" y="116.0" width="18.0" height="18.0" rx="3" fill="#2a78d6"/>
+<rect x="802.0" y="110.0" width="66.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="810.0" y="116.0" width="18.0" height="18.0" rx="3" fill="#2a78d6"/>
+<rect x="654.0" y="168.0" width="66.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="662.0" y="174.0" width="18.0" height="18.0" rx="3" fill="#eb6834" stroke="#0b0b0b" stroke-width="2"/>
+<rect x="728.0" y="168.0" width="66.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="736.0" y="174.0" width="18.0" height="18.0" rx="3" fill="#eb6834"/>
+<rect x="802.0" y="168.0" width="66.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="810.0" y="174.0" width="18.0" height="18.0" rx="3" fill="#eb6834"/>
+<rect x="832.0" y="174.0" width="18.0" height="18.0" rx="3" fill="none" stroke="#8a8985" stroke-width="1.5" stroke-dasharray="3 2"/>
+<line x1="836.0" y1="178.0" x2="846.0" y2="188.0" stroke="#8a8985" stroke-width="1.5"/>
+<line x1="846.0" y1="178.0" x2="836.0" y2="188.0" stroke="#8a8985" stroke-width="1.5"/>
+<text x="687.0" y="236.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="bold">2</text>
+<text x="761.0" y="236.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="bold">2</text>
+<text x="835.0" y="236.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="bold">2</text>
+<text x="650.0" y="268.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">SPOT started in 1a → SPOT stopped in 1d</text>
+<rect x="30.0" y="272.0" width="16.0" height="16.0" rx="3" fill="none" stroke="#8a8985" stroke-width="1.5" stroke-dasharray="3 2"/>
+<line x1="34.0" y1="276.0" x2="42.0" y2="284.0" stroke="#8a8985" stroke-width="1.5"/>
+<line x1="42.0" y1="276.0" x2="34.0" y2="284.0" stroke="#8a8985" stroke-width="1.5"/>
+<text x="54.0" y="285.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">stopped</text>
+<rect x="120.4" y="272.0" width="16.0" height="16.0" rx="3" fill="#eb6834" stroke="#0b0b0b" stroke-width="2"/>
+<text x="144.4" y="285.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">started</text>
+</svg>

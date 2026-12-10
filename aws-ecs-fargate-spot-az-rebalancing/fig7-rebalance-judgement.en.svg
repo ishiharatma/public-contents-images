@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" font-family="'Noto Sans CJK JP','Noto Sans JP','Hiragino Sans','Segoe UI',sans-serif">
+<rect width="960" height="330" fill="#ffffff"/>
+<rect x="40.0" y="15.0" width="14.0" height="14.0" rx="3" fill="#2a78d6"/>
+<text x="60.0" y="26.0" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">FARGATE (on-demand)</text>
+<rect x="218.2" y="15.0" width="14.0" height="14.0" rx="3" fill="#eb6834"/>
+<text x="238.2" y="26.0" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">FARGATE_SPOT</text>
+<text x="40.0" y="68.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="bold">After scale-in (desired 6, total 1/2/3)</text>
+<text x="146.0" y="96.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="bold">1a</text>
+<text x="230.0" y="96.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="bold">1c</text>
+<text x="314.0" y="96.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="bold">1d</text>
+<text x="40.0" y="141.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">FARGATE</text>
+<rect x="108.0" y="110.0" width="76.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="116.0" y="116.0" width="18.0" height="18.0" rx="3" fill="#2a78d6"/>
+<rect x="192.0" y="110.0" width="76.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="200.0" y="116.0" width="18.0" height="18.0" rx="3" fill="#2a78d6"/>
+<rect x="276.0" y="110.0" width="76.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="284.0" y="116.0" width="18.0" height="18.0" rx="3" fill="#2a78d6"/>
+<text x="40.0" y="199.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">SPOT</text>
+<rect x="108.0" y="168.0" width="76.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="192.0" y="168.0" width="76.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="200.0" y="174.0" width="18.0" height="18.0" rx="3" fill="#eb6834"/>
+<rect x="276.0" y="168.0" width="76.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="284.0" y="174.0" width="18.0" height="18.0" rx="3" fill="#eb6834"/>
+<rect x="306.0" y="174.0" width="18.0" height="18.0" rx="3" fill="#eb6834"/>
+<text x="40.0" y="236.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">Total</text>
+<text x="146.0" y="236.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="bold">1</text>
+<text x="230.0" y="236.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="bold">2</text>
+<text x="314.0" y="236.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="bold">3</text>
+<text x="366.0" y="141.0" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">diff 0</text>
+<text x="366.0" y="199.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="bold">diff 2</text>
+<text x="40.0" y="268.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="bold">✓ SPOT differs by 2 → rebalanced ~15 min later</text>
+<text x="510.0" y="68.0" font-size="14" fill="#0b0b0b" text-anchor="start" font-weight="bold">After scale-out (desired 9, total 4/2/3)</text>
+<text x="616.0" y="96.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="bold">1a</text>
+<text x="700.0" y="96.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="bold">1c</text>
+<text x="784.0" y="96.0" font-size="13" fill="#52514e" text-anchor="middle" font-weight="bold">1d</text>
+<text x="510.0" y="141.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">FARGATE</text>
+<rect x="578.0" y="110.0" width="76.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="586.0" y="116.0" width="18.0" height="18.0" rx="3" fill="#2a78d6"/>
+<rect x="608.0" y="116.0" width="18.0" height="18.0" rx="3" fill="#2a78d6"/>
+<rect x="662.0" y="110.0" width="76.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="670.0" y="116.0" width="18.0" height="18.0" rx="3" fill="#2a78d6"/>
+<rect x="746.0" y="110.0" width="76.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="754.0" y="116.0" width="18.0" height="18.0" rx="3" fill="#2a78d6"/>
+<text x="510.0" y="199.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">SPOT</text>
+<rect x="578.0" y="168.0" width="76.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="586.0" y="174.0" width="18.0" height="18.0" rx="3" fill="#eb6834"/>
+<rect x="608.0" y="174.0" width="18.0" height="18.0" rx="3" fill="#eb6834"/>
+<rect x="662.0" y="168.0" width="76.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="670.0" y="174.0" width="18.0" height="18.0" rx="3" fill="#eb6834"/>
+<rect x="746.0" y="168.0" width="76.0" height="50.0" rx="6" fill="#f4f3f0"/>
+<rect x="754.0" y="174.0" width="18.0" height="18.0" rx="3" fill="#eb6834"/>
+<rect x="776.0" y="174.0" width="18.0" height="18.0" rx="3" fill="#eb6834"/>
+<text x="510.0" y="236.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">Total</text>
+<text x="616.0" y="236.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="bold">4</text>
+<text x="700.0" y="236.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="bold">2</text>
+<text x="784.0" y="236.0" font-size="15" fill="#0b0b0b" text-anchor="middle" font-weight="bold">3</text>
+<text x="836.0" y="141.0" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">diff 1</text>
+<text x="836.0" y="199.0" font-size="13" fill="#52514e" text-anchor="start" font-weight="normal">diff 1</text>
+<text x="510.0" y="268.0" font-size="13" fill="#0b0b0b" text-anchor="start" font-weight="bold">– Both within 1 → nothing in 30 min</text>
+<text x="40.0" y="314.0" font-size="12" fill="#52514e" text-anchor="start" font-weight="normal">The check uses the difference per provider, not the total per AZ</text>
+</svg>
